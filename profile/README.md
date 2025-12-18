@@ -73,6 +73,7 @@ Somos estudantes apaixonados por tecnologia, apoiados por mentores, professores 
 
 Agradecemos aos nossos **patrocinadores**, **mentores** e **instituições parceiras** que tornam este projeto possível.
 Cada conquista do robô é fruto do trabalho conjunto de uma comunidade apaixonada por inovação e educação tecnológica.
+
 ---
 
 ## 📜 Licença
